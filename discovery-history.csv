@@ -155,3 +155,4 @@ date,pool_size,quotes_requested,quotes_received,missing_quotes,extra_quotes,usab
 2026-12-05,136,137,137,,0,150,156,42,124,7,AMD;ISRG;ROK;NTAP;PSTG;TER;KLAC,reports/discovery-2026-12-05.md
 2026-12-06,136,137,137,,0,150,154,40,124,7,AMD;ISRG;ROK;NTAP;PSTG;TER;KLAC,reports/discovery-2026-12-06.md
 2026-12-08,136,137,137,,0,150,152,40,122,6,AMD;ISRG;NTAP;ROK;PSTG;TER,reports/discovery-2026-12-08.md
+2026-12-09,136,137,137,,0,149,151,39,122,6,AMD;ISRG;NTAP;ROK;PSTG;TER,reports/discovery-2026-12-09.md
